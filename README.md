@@ -78,6 +78,7 @@ Communication, Teamwork, Fast Learning, Critical Thinking, Time Management, Atte
 - Threads: @joshpryme - https://www.threads.com/@joshpryme
 - GitHub: https://github.com/joshpryme
 - Linktree: http://linktr.ee/joshpryme
+- Twitch: https://www.twitch.tv/joshpryme
 
 ## 📊 GitHub Stats
 ![Josh Pryme GitHub Stats](https://github-readme-stats.vercel.app/api?username=joshpryme&show_icons=true&theme=tokyonight&hide_border=true)
