@@ -86,6 +86,20 @@ Communication, Teamwork, Fast Learning, Critical Thinking, Time Management, Atte
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=joshpryme&theme=tokyonight&hide_border=true)
 
+
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+[Josh Pryme GitHub Stats](https://github-readme-stats.vercel.app/api?username=joshpryme&show_icons=true&hide_rank=true&hide_title=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=58A6FF&text_color=C9D1D9)
+
+[GitHub Streak](https://streak-stats.demolab.com?user=joshpryme&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
+
+[Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=joshpryme&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF)
+
+</div>
+
 ## 🛠️ Tech Stack
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
