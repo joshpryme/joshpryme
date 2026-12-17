@@ -1,4 +1,3 @@
-# Josh Pryme 
 I am Josh Pryme, a Full-Stack Web & Software Developer based in Lagos, Nigeria. I am passionate about creating engaging and user-friendly websites and solving real human problems using technology, critical thinking, and clean, modern code.
 
 I help brands, startups, and individuals turn ideas into powerful, fast, responsive, and scalable digital projects, from design to deployment. I enjoy collaborating with teams to bring ideas to life, and I am always eager to learn new technologies and stay updated with industry trends.
@@ -56,7 +55,6 @@ Communication, Teamwork, Fast Learning, Critical Thinking, Time Management, Atte
 - Linktree: http://linktr.ee/joshpryme
 
 ## SEO Head Code
-Replace my old head code with this:
 
 <head>
   <meta charset="UTF-8" />
