@@ -1,22 +1,4 @@
-# Josh Pryme - Official Details
-
-Update my portfolio website with these details. Do not change my design. Only update the About, Skills, Projects, Contact, and SEO head sections.
-
-## Profile
-- Full Name: Oluwatobiloba Joshua
-- Brand Name: Josh Pryme
-- Username: @joshpryme
-- Title: Full-Stack Web & Software Developer
-- Location: Lagos, Nigeria
-- School: Yemi International College
-- Founder: Joshpryme Hub
-- Slogan: Silent Moves. Loud Results.
-- Years Active: 2020 - Present
-- Email: contact@joshpryme.com
-- Portfolio: https://joshpryme.netlify.app
-- Website: http://joshpryme.com
-
-## About Me
+# Josh Pryme 
 I am Josh Pryme, a Full-Stack Web & Software Developer based in Lagos, Nigeria. I am passionate about creating engaging and user-friendly websites and solving real human problems using technology, critical thinking, and clean, modern code.
 
 I help brands, startups, and individuals turn ideas into powerful, fast, responsive, and scalable digital projects, from design to deployment. I enjoy collaborating with teams to bring ideas to life, and I am always eager to learn new technologies and stay updated with industry trends.
