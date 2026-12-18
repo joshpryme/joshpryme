@@ -68,6 +68,9 @@ Communication, Teamwork, Fast Learning, Critical Thinking, Time Management, Atte
 2. Client Project - https://inspiring-paprenjak-f42cdd.netlify.app/
 3. Client Project - https://pf4la6yzba7dq.ok.kimi.link
 
+## Portfolio 
+- https://joshpryme.vercel.app
+
 ## Social Media
 - Instagram: @joshpryme - https://www.instagram.com/joshpryme
 - YouTube: @joshprymee - https://www.youtube.com/@joshprymee
