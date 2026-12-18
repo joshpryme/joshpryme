@@ -72,12 +72,12 @@ Communication, Teamwork, Fast Learning, Critical Thinking, Time Management, Atte
 - https://joshpryme.vercel.app
 
 ## Social Media
+- Facebook: Josh Pryme
 - Instagram: @joshpryme - https://www.instagram.com/joshpryme
 - YouTube: @joshprymee - https://www.youtube.com/@joshprymee
 - X (Twitter): @joshpryme - https://x.com/Joshpryme
 - TikTok: @joshpryme - http://tiktok.com/@joshpryme
-- Facebook: Josh Pryme
-- LinkedIn: Josh Pryme
+- LinkedIn: - LinkedIn: https://www.linkedin.com/in/joshpryme
 - Threads: @joshpryme - https://www.threads.com/@joshpryme
 - GitHub: https://github.com/joshpryme
 - Linktree: http://linktr.ee/joshpryme
