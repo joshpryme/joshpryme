@@ -76,11 +76,11 @@ Communication, Teamwork, Fast Learning, Critical Thinking, Time Management, Atte
 - Instagram: @joshpryme - https://www.instagram.com/joshpryme
 - YouTube: @joshprymee - https://www.youtube.com/@joshprymee
 - X (Twitter): @joshpryme - https://x.com/Joshpryme
-- TikTok: @joshpryme - http://tiktok.com/@joshpryme
+- TikTok: @joshpryme - https://tiktok.com/@joshpryme
 - LinkedIn: - LinkedIn: https://www.linkedin.com/in/joshpryme
 - Threads: @joshpryme - https://www.threads.com/@joshpryme
 - GitHub: https://github.com/joshpryme
-- Linktree: http://linktr.ee/joshpryme
+- Linktree: https://linktr.ee/joshpryme
 - Twitch: https://www.twitch.tv/joshpryme
 
 ## 📊 GitHub Stats
